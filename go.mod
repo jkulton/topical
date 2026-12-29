@@ -1,6 +1,6 @@
 module github.com/jkulton/topical
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/gorilla/mux v1.8.0
@@ -14,5 +14,5 @@ require (
 	github.com/aymerick/douceur v0.2.0 // indirect
 	github.com/gorilla/css v1.0.0 // indirect
 	github.com/gorilla/securecookie v1.1.1 // indirect
-	golang.org/x/net v0.0.0-20210614182718-04defd469f4e // indirect
+	golang.org/x/net v0.55.0 // indirect
 )
